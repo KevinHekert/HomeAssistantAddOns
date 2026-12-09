@@ -7,7 +7,7 @@ args:
   EASY_ADD_VERSION: "0.8.20"
   ENTRYPOINT_DEMOTER_VERSION: "0.5.4"
   SET_PROPERTY_VERSION: "0.2.0"
-  RESTIFY_VERSION: "1.7.22"
+  RESTIFY_VERSION: "1.7.23"
   MC_MONITOR_VERSION: "1.21.1"
 labels:
   org.opencontainers.image.title: "Minecraft Bedrock Beta (HA Add-on)"

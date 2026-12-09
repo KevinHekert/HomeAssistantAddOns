@@ -1,3 +1,6 @@
+## 1.0.75 - 2026-12-09
+- Updated RESTIFY from '1.7.22' to '1.7.23'%0A
+
 ## 1.0.74 - 2026-12-08
 - Updated Bedrock Server from '1.26.66.1' to '1.26.70.3'
 

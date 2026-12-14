@@ -1,3 +1,6 @@
+## 1.0.77 - 2026-12-14
+- Updated MC_MONITOR from '1.21.2' to '1.22.0'%0A
+
 ## 1.0.76 - 2026-12-14
 - Updated EASY_ADD from '0.8.20' to '0.8.21'%0A- Updated SET_PROPERTY from '0.2.0' to '0.2.1'%0A- Updated MC_MONITOR from '1.21.1' to '1.21.2'%0A- Updated ENTRYPOINT_DEMOTER from '0.5.4' to '0.5.5'%0A
 

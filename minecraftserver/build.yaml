@@ -4,11 +4,11 @@ build_from:
 args:
   BDS_VERSION: "1.26.70.3"
   BDS_URL: "https://www.minecraft.net/bedrockdedicatedserver/bin-linux/bedrock-server-1.26.70.3.zip"
-  EASY_ADD_VERSION: "0.8.20"
-  ENTRYPOINT_DEMOTER_VERSION: "0.5.4"
-  SET_PROPERTY_VERSION: "0.2.0"
+  EASY_ADD_VERSION: "0.8.21"
+  ENTRYPOINT_DEMOTER_VERSION: "0.5.5"
+  SET_PROPERTY_VERSION: "0.2.1"
   RESTIFY_VERSION: "1.7.23"
-  MC_MONITOR_VERSION: "1.21.1"
+  MC_MONITOR_VERSION: "1.21.2"
 labels:
   org.opencontainers.image.title: "Minecraft Bedrock Beta (HA Add-on)"
   org.opencontainers.image.description: "Bedrock server gebundeld"

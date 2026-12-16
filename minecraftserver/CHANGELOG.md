@@ -1,3 +1,7 @@
+## 1.0.78 - 2026-12-16
+- Updated Bedrock Server from '1.26.70.3' to '1.26.71.1'
+
+
 ## 1.0.77 - 2026-12-14
 - Updated MC_MONITOR from '1.21.2' to '1.22.0'%0A
 
